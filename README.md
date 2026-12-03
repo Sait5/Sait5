@@ -16,6 +16,18 @@
 
 ---
 
+## Проекты / Projects
+
+### Resonance
+
+**Русский.** Веб-приложение с восемью интерактивными 3D-инструментами, от рояля и гитары до барабанов и трубы. На них можно играть мышью, с сенсорного экрана, клавиатуры или MIDI-контроллера. Клавиши и струны реагируют на нажатия, а звук воспроизводится из записанных семплов.
+
+**English.** A browser app with eight playable 3D instruments, from piano and guitar to drums and trumpet. Play with a mouse, touchscreen, computer keyboard, or MIDI controller. Keys and strings respond as you play, and the audio engine uses recorded samples.
+
+[Демо / Live demo](https://resonance-eta-lemon.vercel.app/) · [Исходный код / Source code](https://github.com/Sait5/Resonance)
+
+---
+
 ##  Связь со мной
 
 <p align="center">
