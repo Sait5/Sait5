@@ -26,6 +26,14 @@
 
 [Демо / Live demo](https://resonance-eta-lemon.vercel.app/) · [Исходный код / Source code](https://github.com/Sait5/Resonance)
 
+### Velocity Atelier
+
+**Русский.** Интерактивный автомобильный шоурум в браузере. Можно осмотреть восемь машин, изменить цвет кузова и отделку салона, открыть двери и отправиться в виртуальную поездку.
+
+**English.** An interactive car showroom in the browser. Explore eight cars, customize the paint and interior, open the doors, and take a virtual drive.
+
+[Демо / Live demo](https://project-rkm9y.vercel.app/) · [Исходный код / Source code](https://github.com/Sait5/velocity-atelier)
+
 ---
 
 ##  Связь со мной
